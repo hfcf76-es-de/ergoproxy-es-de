@@ -49,6 +49,9 @@ Carousel items consist of a screenshot, the physical media, and the game logo, a
 Game Marquee
 Items in the carousel are the game logos
 
+# Splash screen customization
+To customize the splash screen according to the theme, here is the link to the repository for this and other themes. (https://github.com/hfcf76-es-de/splashcreens-es-de.git)
+
 # License
 You are free to share and adapt this theme as long as you provide attribution back to all orinal authors, as well share any updates you make under the same licence terms.
 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
