@@ -1,3 +1,6 @@
+![description](https://github.com/hfcf76-es-de/splashcreens-es-de/blob/main/ergoproxy-es.svg)
+
+
 # Ergo Proxy (Revisited) (https://github.com/hfcf76-es-de), theme for [ES-DE](https://es-de.org/)
 
 Ergo Proxy is a theme based/ported from the theme created by "Ryuuji" for the [RetroFE](http://retrofe.nl/) frontend, featuring some additional layouts for ES-DE.
